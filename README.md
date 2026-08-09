@@ -1,4 +1,6 @@
-# 👋 Hola, soy Juan Esteban Morales Sandoval
+<p align="center">
+  <img src="assets/matrix-hero.svg" alt="Juan Esteban Morales — Full-Stack Developer" width="100%"/>
+</p>
 
 **Full-stack developer** con foco en construir productos reales de principio a fin:
 frontend, backend, datos y despliegue. Me gusta el código que se puede verificar:
@@ -12,13 +14,25 @@ measurable results.
 
 ## 🛠️ Stack
 
-**Frontend** · React · TypeScript · Vite · Tailwind CSS · React Native / Expo
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Bun](https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Testing](https://img.shields.io/badge/Testing-Vitest%20%7C%20Bun%20%7C%20Playwright-6DA55F?style=for-the-badge&logo=checkmarx&logoColor=white)
 
-**Backend** · Node.js / Bun · REST APIs · Python · Supabase (PostgreSQL, Auth, RLS)
+---
 
-**Data & AI** · ETL pipelines · yt-dlp · LLM tooling · AI agents
+## 📊 GitHub Stats
 
-**Tooling** · Git · CI/CD · Testing (Vitest, Bun test, Playwright) · Cloudflare Pages
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=JuanMS20&theme=matrix&hide_border=true&date_format=j%2Fn%5BY%5D" alt="GitHub Streak"/>
+</p>
 
 ---
 
@@ -53,5 +67,5 @@ Agente de IA nativo de terminal que busca en la web, escribe y ejecuta código.
 
 ## 📫 Contacto
 
-- ✉️ cojuanv1@gmail.com
+- ✉️ [juanesm2004@gmail.com](mailto:juanesm2004@gmail.com)
 - 🐙 [github.com/JuanMS20](https://github.com/JuanMS20)
