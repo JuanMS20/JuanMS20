@@ -5,10 +5,9 @@
   <rect y="300" width="1200" height="100" fill="#CE1126"/>
 
   <!-- Franja semitransparente para legibilidad del título -->
-  <rect y="140" width="1200" height="90" fill="#000000" opacity="0.25"/>
+  <rect y="130" width="1200" height="90" fill="#000000" opacity="0.25"/>
 
   <!-- Título -->
-  <text x="600" y="195" text-anchor="middle" fill="#ffffff" font-size="56" font-weight="bold" letter-spacing="2">JUAN ESTEBAN MORALES</text>
-  <text x="600" y="240" text-anchor="middle" fill="#FCD116" font-size="24" opacity="0.95" letter-spacing="6">FULL-STACK DEVELOPER</text>
-  <text x="600" y="278" text-anchor="middle" fill="#ffffff" font-size="18" opacity="0.9" letter-spacing="3">REACT · TYPESCRIPT · SUPABASE · PYTHON · BUN</text>
+  <text x="600" y="185" text-anchor="middle" fill="#ffffff" font-size="56" font-weight="bold" letter-spacing="2">JUAN ESTEBAN MORALES SANDOVAL</text>
+  <text x="600" y="255" text-anchor="middle" fill="#ffffff" font-size="18" opacity="0.9" letter-spacing="3">REACT · TYPESCRIPT · SUPABASE · PYTHON · BUN</text>
 </svg>
