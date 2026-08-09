@@ -1,4 +1,6 @@
-# 👋 Juan Esteban Morales Sandoval — Full-Stack Developer
+<p align="center">
+  <img src="assets/matrix-hero.svg" alt="Juan Esteban Morales — Full-Stack Developer" width="100%"/>
+</p>
 
 **Full-stack developer** con foco en construir productos reales de principio a fin:
 frontend, backend, datos y despliegue. Me gusta el código que se puede verificar:
