@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/matrix-hero.svg" alt="Juan Esteban Morales" width="100%"/>
+  <img src="assets/hero.svg" alt="Juan Esteban Morales Sandoval" width="100%"/>
 </p>
 
 **Desarrollador web** con foco en construir productos reales de principio a fin:
